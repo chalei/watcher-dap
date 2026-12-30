@@ -1,0 +1,13 @@
+idf_component_register(
+    SRCS
+        "src/watcher_codec.c"
+        "src/audio_dsp.c"
+        "src/audio_player.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        watcher_bsp
+        esp_driver_i2s
+        esp_codec_dev
+        esp_audio_codec
+)

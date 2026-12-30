@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "main.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        watcher_bsp
+        audio_player
+        watcher_ui
+        wifi_upload
+)

@@ -1,0 +1,13 @@
+idf_component_register(
+    SRCS
+        "src/watcher_ui.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_timer
+        watcher_bsp
+        audio_player
+        wifi_upload
+        esp_lvgl_port
+        lvgl
+)

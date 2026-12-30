@@ -1,0 +1,17 @@
+# ESP-IDF build & generated files
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+.cache/
+
+# SenseCraft local build artifacts & transients
+.sensecraft/*.bin
+.sensecraft/*.payload.json
+.sensecraft/archive/
+
+# macOS / editor files
+.DS_Store
+*.swp
+*.swo
+.vscode/

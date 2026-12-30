@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <radialGradient id="bgGlow" cx="35%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#11223a"/>
+      <stop offset="55%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#06080d"/>
+    </radialGradient>
+    <radialGradient id="cyanHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a3548"/>
+      <stop offset="50%" stop-color="#171e2b"/>
+      <stop offset="100%" stop-color="#0f141e"/>
+    </linearGradient>
+    <linearGradient id="knobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="url(#bgGlow)"/>
+  <circle cx="385" cy="450" r="340" fill="url(#cyanHalo)"/>
+
+  <!-- Subtle background grid accents -->
+  <g stroke="#1e293b" stroke-opacity="0.35" stroke-width="1">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+    <line x1="720" y1="0" x2="720" y2="900"/>
+  </g>
+
+  <!-- SenseCAP Watcher Body -->
+  <g transform="translate(155, 220)">
+    <!-- Soft shadow -->
+    <rect x="18" y="28" width="460" height="460" rx="108" fill="#000000" fill-opacity="0.45"/>
+    <!-- Side rotary encoder knob K1 -->
+    <rect x="448" y="88" width="38" height="104" rx="12" fill="url(#knobGrad)" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="456" y1="108" x2="478" y2="108" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="2"/>
+    <line x1="456" y1="124" x2="478" y2="124" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="2"/>
+    <line x1="456" y1="140" x2="478" y2="140" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="2"/>
+    <line x1="456" y1="156" x2="478" y2="156" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="2"/>
+    <line x1="456" y1="172" x2="478" y2="172" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="2"/>
+
+    <!-- Main enclosure -->
+    <rect x="0" y="0" width="460" height="460" rx="104" fill="url(#bodyGrad)" stroke="#475569" stroke-opacity="0.55" stroke-width="3"/>
+    <!-- Inner bezel -->
+    <circle cx="230" cy="230" r="196" fill="#05070b" stroke="#334155" stroke-width="4"/>
+
+    <!-- 412x412 Circular Display UI -->
+    <circle cx="230" cy="230" r="184" fill="#0b0e14"/>
+
+    <!-- Outer progress track -->
+    <circle cx="230" cy="230" r="170" fill="none" stroke="#1e293b" stroke-width="10"
+            stroke-dasharray="800 300" stroke-dashoffset="-135" stroke-linecap="round"
+            transform="rotate(135 230 230)"/>
+    <!-- Active progress arc -->
+    <circle cx="230" cy="230" r="170" fill="none" stroke="url(#arcGrad)" stroke-width="10"
+            stroke-dasharray="520 600" stroke-linecap="round"
+            transform="rotate(135 230 230)"/>
+    <!-- Arc knob dot -->
+    <circle cx="388" cy="166" r="8" fill="#f8fafc" stroke="#38bdf8" stroke-width="3"/>
+
+    <!-- Top VOL & Battery badges -->
+    <text x="230" y="96" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#38bdf8">VOL: 65%</text>
+    <text x="230" y="114" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">BAT 92%</text>
+
+    <!-- Center disc & animated EQ bars -->
+    <circle cx="230" cy="184" r="52" fill="#161b26" stroke="#38bdf8" stroke-width="2.5"/>
+    <g fill="#22c55e">
+      <rect x="204" y="182" width="8" height="24" rx="4"/>
+      <rect x="218" y="164" width="8" height="42" rx="4"/>
+      <rect x="232" y="172" width="8" height="34" rx="4"/>
+      <rect x="246" y="178" width="8" height="28" rx="4"/>
+    </g>
+
+    <!-- Track title & codec -->
+    <text x="230" y="264" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Midnight Groove</text>
+    <text x="230" y="285" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">SenseCAP Watcher DAP</text>
+    <text x="230" y="304" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#38bdf8">MP3 · 320 kbps · 44.1 kHz</text>
+
+    <!-- Timestamps -->
+    <text x="122" y="318" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">02:14</text>
+    <text x="338" y="318" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">03:48</text>
+
+    <!-- Bottom controls -->
+    <circle cx="136" cy="348" r="16" fill="#161b26"/>
+    <circle cx="180" cy="348" r="18" fill="#161b26"/>
+    <circle cx="230" cy="348" r="24" fill="#38bdf8"/>
+    <rect x="222" y="338" width="5" height="20" rx="2" fill="#0b0e14"/>
+    <rect x="233" y="338" width="5" height="20" rx="2" fill="#0b0e14"/>
+    <circle cx="280" cy="348" r="18" fill="#161b26"/>
+    <circle cx="324" cy="348" r="16" fill="#161b26"/>
+
+    <!-- RGB Status LED glow (green = playing) -->
+    <circle cx="230" cy="436" r="5" fill="#22c55e"/>
+    <circle cx="230" cy="436" r="11" fill="#22c55e" fill-opacity="0.25"/>
+  </g>
+
+  <!-- Right-side Typography & Feature Pills -->
+  <g transform="translate(680, 265)">
+    <rect x="0" y="0" width="215" height="32" rx="16" fill="#161b26" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="107" y="21" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#38bdf8" letter-spacing="1.2">SENSECAP WATCHER</text>
+
+    <text x="0" y="102" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="#f8fafc">Watcher DAP</text>
+    <text x="0" y="144" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="22" fill="#94a3b8">Circular ESP32-S3 Digital Audio Player</text>
+
+    <!-- Feature badges -->
+    <g transform="translate(0, 185)" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#e2e8f0">
+      <circle cx="10" cy="-5" r="5" fill="#38bdf8"/>
+      <text x="26" y="0">MP3 &amp; 16-bit WAV on MicroSD / 16 MB Flash</text>
+
+      <circle cx="10" cy="35" r="5" fill="#22c55e"/>
+      <text x="26" y="40">Core 1 5-Band Biquad EQ + Bass Boost DSP</text>
+
+      <circle cx="10" cy="75" r="5" fill="#f59e0b"/>
+      <text x="26" y="80">4-Screen 412×412 LVGL Touch + Rotary Knob</text>
+
+      <circle cx="10" cy="115" r="5" fill="#a78bfa"/>
+      <text x="26" y="120">Built-in Wi-Fi SoftAP Drag &amp; Drop Upload</text>
+    </g>
+  </g>
+</svg>

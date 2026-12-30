@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS
+        "src/pca9535.c"
+        "src/watcher_board.c"
+        "src/watcher_periph.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_timer
+        esp_driver_i2c
+        esp_driver_spi
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_adc
+        esp_lcd
+        esp_lcd_spd2010
+        esp_lcd_touch_spd2010
+        led_strip
+        fatfs
+        wear_levelling
+        sdmmc
+)

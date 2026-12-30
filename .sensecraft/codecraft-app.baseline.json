@@ -1,0 +1,127 @@
+{
+  "info": {
+    "app_name": "Watcher DAP",
+    "excerpt": "Turn your SenseCAP Watcher into a standalone circular-screen Digital Audio Player with MP3/WAV playback, 5-band biquad EQ, rotary knob controls, and built-in Wi-Fi song upload.",
+    "scene": "4",
+    "license": "Apache-2.0",
+    "author": "Hendra",
+    "allow_commerce": 1,
+    "allow_remix": 0,
+    "source_repo_url": null
+  },
+  "images": [
+    "https://sensecraft-statics.seeed.cc/refer/pic/1798599487392_EMoOB6_cover.png"
+  ],
+  "deployment": {
+    "blocks": [
+      {
+        "id": "intro_1",
+        "type": "paragraph",
+        "content": "Watcher DAP transforms the Seeed Studio SenseCAP Watcher into a dedicated portable music player built on ESP32-S3, featuring a 412x412 circular LVGL touch interface, tactile rotary encoder navigation, real-time 5-band biquad EQ with Bass Boost on Core 1, and automatic Class-D amplifier gating for quiet idle operation.",
+        "indent": 0
+      },
+      {
+        "id": "intro_2",
+        "type": "bullet",
+        "content": "<strong>Audio Playback:</strong> Plays MP3 and 16-bit PCM WAV files from a FAT32 MicroSD card (<code>/music</code>) or the built-in 16 MB internal flash partition via a 128 KB PSRAM ring buffer.",
+        "indent": 0
+      },
+      {
+        "id": "intro_3",
+        "type": "bullet",
+        "content": "<strong>Real-Time DSP:</strong> 5-band peaking biquad equalizer (60 Hz, 230 Hz, 910 Hz, 4 kHz, 14 kHz, +/-12 dB), 100 Hz Bass Boost low-shelf toggle, and 5 sound presets (Flat, Acoustic, Rock, Jazz, Pop).",
+        "indent": 0
+      },
+      {
+        "id": "intro_4",
+        "type": "bullet",
+        "content": "<strong>4 Circular Screens:</strong> Now Playing (draggable progress arc and swipe gestures), Music Library (scrollable track list with sort), Volume and Quick Controls (radial gauge, mute, shuffle, repeat, Wi-Fi toggle), and Equalizer.",
+        "indent": 0
+      },
+      {
+        "id": "intro_5",
+        "type": "bullet",
+        "content": "<strong>Power Management:</strong> Keeps the Himax AI chip disabled for battery savings, shows playback/battery status on the RGB LED, and supports 3-second rotary button hold to power off and power back on.",
+        "indent": 0
+      },
+      {
+        "id": "step_1",
+        "type": "step",
+        "title": "Flash Watcher DAP Firmware",
+        "content": "Flash Watcher DAP Firmware",
+        "expanded": true,
+        "indent": 0
+      },
+      {
+        "id": "p_1",
+        "type": "paragraph",
+        "content": "Connect your SenseCAP Watcher to your computer using a USB-C data cable. Use the firmware flasher tool below to write the merged ESP32-S3 image to address <code>0x0</code> (select the ESP32-S3 serial port when prompted; on macOS/Linux this is typically the higher-numbered CH342 port).",
+        "indent": 0
+      },
+      {
+        "id": "ff_1",
+        "type": "flash-firmware",
+        "config": {
+          "device_id": "113991315",
+          "device_type": "37",
+          "flash_mode": "bin",
+          "firmware_url": "https://sensecraft-statics.seeed.cc/refer/firmware/424854701555712/1798599435825_NYNYES_watcher-dap-merged.bin",
+          "firmware_name": "watcher-dap-merged.bin",
+          "firmware_size": "1858304",
+          "flash_address": "0x0",
+          "muse_gadget": false,
+          "full_flash": false
+        }
+      },
+      {
+        "id": "step_2",
+        "type": "step",
+        "title": "Add Music via MicroSD or Wi-Fi Upload",
+        "content": "Add Music via MicroSD or Wi-Fi Upload",
+        "expanded": true,
+        "indent": 0
+      },
+      {
+        "id": "p_2",
+        "type": "paragraph",
+        "content": "<strong>Option A — MicroSD Card:</strong> Format a MicroSD card as FAT32, create a <code>/music</code> folder, copy your <code>.mp3</code> or 16-bit PCM <code>.wav</code> files into it, insert the card, and reboot. Playback starts automatically at 50% volume.",
+        "indent": 0
+      },
+      {
+        "id": "p_3",
+        "type": "paragraph",
+        "content": "<strong>Option B — Built-in Wi-Fi Upload (No SD Card Needed):</strong> When booted without a MicroSD card, Watcher DAP mounts its 16 MB internal flash partition and starts the local <code>Watcher-DAP</code> Wi-Fi hotspot (credentials are shown on the device screen). Connect from your phone or computer and open <code>http://192.168.4.1</code> to drag and drop songs directly to the device.",
+        "indent": 0
+      },
+      {
+        "id": "step_3",
+        "type": "step",
+        "title": "Control Playback, EQ, and Power",
+        "content": "Control Playback, EQ, and Power",
+        "expanded": true,
+        "indent": 0
+      },
+      {
+        "id": "p_4",
+        "type": "paragraph",
+        "content": "Swipe left/right on Now Playing to skip tracks, swipe up to open the Music Library, or drag the outer arc to scrub. Double-press the side rotary encoder to cycle through all 4 screens, rotate to adjust volume/scroll/cycle EQ presets, and short-press to play/pause, select a track, mute, or toggle Bass Boost.",
+        "indent": 0
+      },
+      {
+        "id": "p_5",
+        "type": "paragraph",
+        "content": "Hold the rotary encoder button for <strong>3 seconds</strong> from any screen to power off cleanly (muting the speaker amplifier and turning off the display). Hold the same button for 3 seconds to turn the device back on.",
+        "indent": 0
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "113991315",
+      "quantity": "1",
+      "name": "SenseCAP Watcher Clear Enclosure",
+      "note": "ESP32-S3 main unit with 412x412 circular touch display, rotary encoder, ES8311 DAC, speaker, MicroSD slot, and 32 MB flash",
+      "buy_url": "https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html?___store=retailer"
+    }
+  ]
+}
