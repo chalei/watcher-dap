@@ -1,3 +1,5 @@
+<img width="2688" height="1512" alt="Gemini_Generated_Image_10dd84d37c6dab9a" src="https://github.com/user-attachments/assets/c15bd3bc-69af-46a6-9b81-69ed75b7f2c5" />
+
 # Watcher DAP
 
 A standalone Digital Audio Player (DAP) firmware for the **Seeed Studio SenseCAP Watcher** (ESP32-S3, 32 MB QIO Flash, 8 MB Octal PSRAM) built on ESP-IDF v5.2+ / v6.0+ and LVGL v9.
@@ -5,6 +7,7 @@ A standalone Digital Audio Player (DAP) firmware for the **Seeed Studio SenseCAP
 The firmware turns the SenseCAP Watcher into a dedicated circular-screen music player with hardware-accelerated MP3/WAV playback, a real-time 5-band biquad equalizer + Bass Boost DSP, tactile rotary encoder navigation, and battery-aware power management — while keeping the Himax AI chip (`EXP_Himax_EN` LOW, `GPIO21` unasserted) and ES7243E microphone ADC completely disabled.
 
 ---
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-30 at 10 06 09" src="https://github.com/user-attachments/assets/b73f2029-8788-492f-a10c-ebe1bd591433" />
 
 ## Features
 
